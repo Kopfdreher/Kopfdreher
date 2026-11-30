@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,graphql,tailwind,vue,go,postgres,mongodb,prisma,docker,bash,c,cpp,figma" alt="TypeScript, JavaScript, React, NextJS, NodeJS, Express.js, GraphQL, Tailwind CSS, Vue, Go, PostgreSQL, MongoDB, Prisma, Docker, Bash, C, C++, Figma" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,express,graphql,tailwind,vue,go,postgres,prisma,docker,bash,cpp,figma" alt="TypeScript, JavaScript, React, NextJS, Express.js, GraphQL, Tailwind CSS, Vue, Go, PostgreSQL, Prisma, Docker, Bash, C++, Figma" />
   </a>
 </p>
 
