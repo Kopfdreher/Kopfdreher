@@ -8,12 +8,12 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,vue,go,nodejs,nextjs,postgres,docker,c,cpp,bash,figma" alt="TypeScript, JavaScript, React, Vue, Go, NodeJS, NextJS, PostgreSQL, Docker, C, C++, Bash, Figma" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,vue,go,nodejs,nextjs,express,graphql,postgres,mongodb,prisma,docker,playwright,c,cpp,bash,figma" alt="TypeScript, JavaScript, React, Vue, Go, NodeJS, NextJS, Express.js, GraphQL, PostgreSQL, MongoDB, Prisma, Docker, Playwright, C, C++, Bash, Figma" />
   </a>
 </p>
 
 <p align="center">
-  <sub><b>Currently:</b> TypeScript · JavaScript · React · <b>Also:</b> Vue · Go · Node.js · Next.js · PostgreSQL · Docker · C / C++ · Bash · Unix · Figma · Creative Cloud</sub>
+  <sub><b>Currently:</b> TypeScript · JavaScript · React · <b>Also:</b> Vue · Go · Node.js · Next.js · Express.js · GraphQL · PostgreSQL · MongoDB · Prisma · Drizzle · Docker · Playwright · C / C++ · Bash · Unix · Figma · Creative Cloud</sub>
 </p>
 
 ---
