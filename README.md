@@ -59,7 +59,7 @@ graph TD
 
 #### Software Engineering
 - [Coding Tutor, OWL University of Applied Sciences](https://www.youtube.com/@prog1_tutorium840)
-- [Computer Science, 42 Berlin](https://drive.google.com/file/d/11gtbQ7IAeZVkvZnyaruM-zmlFmmM67kl/view?usp=sharing)
+- [Computer Science, 42 Berlin](https://github.com/Kopfdreher/42-Berlin)
 - [Fullstack Open, University of Helsinki](https://github.com/Kopfdreher/fullstack-open-part00-05)
 
 ---
