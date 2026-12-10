@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <sub><b>Currently:</b> TypeScript · JavaScript · React · Next.js · Node.js · <b>Also:</b> Express.js · GraphQL · Tailwind CSS · Vue · Go · PostgreSQL · MongoDB · Prisma · Drizzle · Docker · Playwright · Bash · Unix · C / C++ · Figma · Creative Cloud</sub>
+  <sub><b>Currently:</b> TypeScript · JavaScript · React · React Native · Next.js · Node.js · <b>Also:</b> Express.js · GraphQL · Tailwind CSS · Vue · Go · PostgreSQL · MongoDB · Prisma · Drizzle · Docker · Playwright · Bash · Unix · C / C++ · Figma · Creative Cloud</sub>
 </p>
 
 ---
